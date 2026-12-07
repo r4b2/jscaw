@@ -11,7 +11,7 @@ Never run `npm publish` from a local machine.
    are configured per package, so on npmjs.com, for **each** of the three packages —
    `jscaw`, `jscaw-win32-x64-msvc`, and `jscaw-win32-arm64-msvc` — go to its **Settings →
    Trusted Publisher → Add trusted publisher**, choose GitHub Actions, and fill in:
-   - Repository: `yggdrion/jscaw`
+   - Repository: `r4b2/jscaw`
    - Workflow filename: `CI.yml`
    - Environment: leave blank
    Enable the **npm publish** allowed action for each publisher. Once all three are
